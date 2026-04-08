@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <math.h>
+ 
+int main()
+{
+  	float p, r, t, si, ci;
+  	printf("25331A05F0\n");
+  	printf("Enter Principal, Rate, Time: ");
+  	scanf("%f %f %f", &p, &r, &t);
+  	si = (p * r * t) / 100.0;
+  	ci = p * pow(1 + r / 100.0, t) - p;
+  	printf("Simple Interest   = %.2f\n", si);
+  	printf("Compound Interest = %.2f\n", ci);
+  	return 0;
+}
